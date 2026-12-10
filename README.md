@@ -29,3 +29,7 @@ Native entry and manifest require a compatible App Kit, not bundled. Optional ap
 [Research](docs/RESEARCH.md) · [Roadmap](docs/ROADMAP.md) · [Scene contract](docs/SCENE.md) · [Offline format](docs/OFFLINE.md).
 
 All demo data is synthetic, imported data is labeled offline/unvalidated. Reality AI is a geometric concept, not real neural inference or photorealistic 3D. Live ICAM2, KAFAS/SAS and environmental-model access remain unverified. Parked/bench research only, not a driving aid. No third-party model weights or database bundled.
+
+## Visual design
+
+[Design reference and six planned menu concepts](docs/concepts/README.md). Concept images are illustrative, not live screenshots; JPEG gallery upload is pending.
