@@ -1,0 +1,12 @@
+'use strict';
+const assert=require('assert'),scene=require('../apps/m_vision/scene'),gate=require('../apps/m_vision/host').gate,scan=require('../tools/catalog').scan;
+const now=1000,f=scene.demo(now);
+assert(scene.accept(f,now));assert.strictEqual(scene.accept(f,1501),null);
+assert.strictEqual(scene.accept({...f,source:'unknown'},now),null);
+assert.strictEqual(scene.accept({...f,objects:[{...f.objects[0],x:NaN}]},now),null);
+assert.strictEqual(scene.accept({...f,objects:[f.objects[0],f.objects[0]]},now),null);
+assert(scene.project(10,0,'Bird View').y<scene.project(0,0,'Bird View').y);
+const g=gate();assert(!g.allowed(now));g.update({speedVehicleCentreOfGravity:0},now);assert(g.allowed(now));assert(!g.allowed(now+3001));g.update({speedVehicleCentreOfGravity:1},now);assert(!g.allowed(now));g.update({speedVehicleCentreOfGravity:65535},now);assert(!g.allowed(now));g.clear();assert(!g.allowed(now));
+const s=scan({service:{'BMW.ENVIRONMENTALMODEL':'ObjectFusionFront'}});assert(s.matches.length>=1&&!s.liveConfirmed);
+const app=require('../apps/m_vision/app.json');assert.deepStrictEqual(app.mguHmi,['ID7']);assert(!app.autostart&&!app.internet);
+console.log('Startup checks passed (synthetic only)');

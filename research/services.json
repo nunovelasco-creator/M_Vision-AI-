@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "verifiedOnG31": false,
+  "source": "SGBD diagnostic references, not wire schemas",
+  "environmental": [
+    {
+      "id": "0xD006",
+      "name": "ObjectFusionFront",
+      "verifiedOnVehicle": false
+    },
+    {
+      "id": "0xF13A",
+      "name": "ObjectFusionFront2",
+      "verifiedOnVehicle": false
+    },
+    {
+      "id": "0xD007",
+      "name": "ObjectRecognitionFrontCamera",
+      "verifiedOnVehicle": false
+    },
+    {
+      "id": "0xF139",
+      "name": "ObjectRecognitionFrontCamera2",
+      "verifiedOnVehicle": false
+    },
+    {
+      "id": "0xD003",
+      "name": "FreeSpaceRecognitionFrontCamera2",
+      "verifiedOnVehicle": false
+    },
+    {
+      "id": "0xD002",
+      "name": "FreeSpaceRecognitionFrontRadar",
+      "verifiedOnVehicle": false
+    },
+    {
+      "id": "0xD018",
+      "name": "LaneCenterLines",
+      "verifiedOnVehicle": false
+    },
+    {
+      "id": "0xD004",
+      "name": "Lanes",
+      "verifiedOnVehicle": false
+    },
+    {
+      "id": "0xD024",
+      "name": "LaneBoundaries",
+      "verifiedOnVehicle": false
+    },
+    {
+      "id": "0xF138",
+      "name": "LaneBoundaries2",
+      "verifiedOnVehicle": false
+    },
+    {
+      "id": "0xD026",
+      "name": "Landmarks",
+      "verifiedOnVehicle": false
+    }
+  ],
+  "radarFamilies": [
+    "OL_SIDE_LH_RADA",
+    "OL_SIDE_RH_RADA",
+    "OBJ_**_BS_SIDE_LH_RADA",
+    "OBJ_**_BS_SIDE_RH_RADA",
+    "OBJ_**_EXT_SIDE_LH_RADA",
+    "OBJ_**_EXT_SIDE_RH_RADA"
+  ],
+  "objectFieldHints": [
+    "PositionX",
+    "PositionY",
+    "Length",
+    "Width",
+    "YawAngle",
+    "ExistenceProbability",
+    "StatusMeasurement",
+    "Timestamp_ObjPos",
+    "Timestamp_ObjMov"
+  ]
+}

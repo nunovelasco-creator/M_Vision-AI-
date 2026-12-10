@@ -1,0 +1,34 @@
+{
+  "id": "m_vision_ai",
+  "title": "M_Vision AI",
+  "description": "Startup 0.1.0 — experimental preview, parked only",
+  "version": "0.1.0",
+  "vendor": "custom",
+  "loggingId": "MVAI",
+  "iconGlyph": "MV",
+  "mguHmi": [
+    "ID7"
+  ],
+  "autostart": false,
+  "readClusterClock": false,
+  "internet": false,
+  "screens": [
+    {
+      "name": "MAIN",
+      "kind": "canvas",
+      "title": "M_Vision AI",
+      "buttons": [],
+      "bar": false,
+      "chrome": true,
+      "fill": true
+    }
+  ],
+  "settings": [],
+  "signals": {
+    "de.bmw.infotainment.vehicle.Vehicle2": {
+      "_instances": "1",
+      "statusCarSpeed2": "rs",
+      "_optional": "stationary gate; no valid signal means blocked"
+    }
+  }
+}
