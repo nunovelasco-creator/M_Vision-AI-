@@ -1,10 +1,10 @@
 {
   "name": "m-vision-ai-startup",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "BMW ID7 parked research prototype",
   "scripts": {
-    "test": "node tests/startup.js",
-    "catalog": "node tools/catalog.js"
+    "test": "node tests/startup.js && node tests/v02.js",
+    "catalog": "node tools/catalog.js",
+    "preview": "node tools/build-preview.js"
   }
 }

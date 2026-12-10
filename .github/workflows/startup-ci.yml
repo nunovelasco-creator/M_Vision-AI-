@@ -12,3 +12,8 @@ jobs:
           node-version: '20'
       - run: npm test
       - run: node --check apps/m_vision/main.js
+      - run: npm run preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m-vision-startup-v02-pc
+          path: dist/M_Vision_Startup.html

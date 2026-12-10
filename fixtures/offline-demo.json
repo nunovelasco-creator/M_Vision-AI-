@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "frames": [
+    {
+      "t": 0,
+      "objects": [
+        {
+          "id": "synthetic-car",
+          "kind": "car",
+          "x": 20,
+          "y": 0,
+          "length": 4.7,
+          "width": 1.9,
+          "yaw": 0,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "t": 250,
+      "objects": [
+        {
+          "id": "synthetic-car",
+          "kind": "car",
+          "x": 19,
+          "y": 0,
+          "length": 4.7,
+          "width": 1.9,
+          "yaw": 0,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "t": 500,
+      "objects": [
+        {
+          "id": "synthetic-car",
+          "kind": "car",
+          "x": 18,
+          "y": 0,
+          "length": 4.7,
+          "width": 1.9,
+          "yaw": 0,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "t": 750,
+      "objects": [
+        {
+          "id": "synthetic-car",
+          "kind": "car",
+          "x": 17,
+          "y": 0,
+          "length": 4.7,
+          "width": 1.9,
+          "yaw": 0,
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "t": 1000,
+      "objects": [
+        {
+          "id": "synthetic-car",
+          "kind": "car",
+          "x": 16,
+          "y": 0,
+          "length": 4.7,
+          "width": 1.9,
+          "yaw": 0,
+          "confidence": 1
+        }
+      ]
+    }
+  ]
+}

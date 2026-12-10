@@ -1,8 +1,8 @@
 {
   "id": "m_vision_ai",
   "title": "M_Vision AI",
-  "description": "Startup 0.1.0 — experimental preview, parked only",
-  "version": "0.1.0",
+  "description": "Startup 0.2.0 — local research preview, parked only",
+  "version": "0.2.0",
   "vendor": "custom",
   "loggingId": "MVAI",
   "iconGlyph": "MV",

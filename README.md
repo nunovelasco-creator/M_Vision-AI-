@@ -1,18 +1,16 @@
-# M_Vision AI — Startup 0.1.0
+# M_Vision AI — Startup V0.2.0
 
-Independent BMW ID7 research application, targeting the G31 LCI central display first. DKOMBI and HUD are deferred.
+Independent BMW G31 / MGU ID7 research project. Central display first; DKOMBI and HUD deferred.
 
-## Current implementation
-- Native App Kit entry point and manifest; requires a separately provided compatible App Kit runtime.
-- M-inspired Bird View / M Radar / Reality research preview, using explicitly labeled synthetic data only.
-- Read-only local interface-catalog inventory; no service subscription to environmental interfaces, no vehicle writes.
-- Versioned scene contract and fail-closed data freshness/validation.
-- Node tests and CI. No external runtime dependencies for tests.
+M_Tube-inspired carbon/graphite theme, M stripes, beveled buttons, side navigation, Bird View, M Radar, Reality AI concept, Diagnostics, Settings, About, Back and Shutdown. Touch/registered App Kit targets; physical iDrive behavior still needs verification.
 
-Run `npm test` with Node 18 or newer. To inspect an exported BMW catalog offline: `node tools/catalog.js /path/to/someip-interfaces.json`.
+## Test without SSH
+Node 18+: `npm test` then `npm run preview`. Open `dist/M_Vision_Startup.html` in a browser. No network dependency. Import the normalized synthetic sample `fixtures/offline-demo.json` or compatible recordings. A local video player decodes a selected video using the browser; it is not connected to the scene or inference. GitHub Actions also generates the HTML artifact. Keyboard arrows/Enter supported in the browser.
 
-See [technical research](docs/RESEARCH.md), [roadmap](docs/ROADMAP.md) and [scene contract](docs/SCENE.md).
+## MGU
+Native entry and manifest require a compatible App Kit, not bundled. Optional app-private recording.json is imported at startup; catalog inventory reads only the known local JSON if permitted. No ECU write, no ADAS requests, no camera takeover. Native rendering requires current zero speed and positive foreground focus; stock display priority and physical runtime compatibility remain untested. No automatic start. No Store package/release yet.
 
-**Not a driving aid. Parked or bench research only.** Live camera acquisition, neural inference, MGU compatibility and Store packaging are NOT validated. No production release. The native entry fails closed without a current valid stationary signal. The original parking/ADAS displays must retain priority. No camera takeover or ECU writes. Data stays local; no cloud dependency.
+## Evidence and scope
+[Research](docs/RESEARCH.md) · [Roadmap](docs/ROADMAP.md) · [Scene contract](docs/SCENE.md) · [Offline format](docs/OFFLINE.md).
 
-The project has no bundled third-party model weights, BMW database, or IterioDev source. Licenses must be reviewed before redistribution.
+All demo data is synthetic, imported data is labeled offline/unvalidated. Reality AI is a geometric concept, not real neural inference or photorealistic 3D. Live ICAM2, KAFAS/SAS and environmental-model access remain unverified. Parked/bench research only, not a driving aid. No third-party model weights or database bundled.
