@@ -1,5 +1,5 @@
 {
-  "id": "m_vision_ai",
+  "id": "m_vision",
   "title": "M_Vision AI",
   "description": "Startup 0.3.0 — local research preview, parked only",
   "version": "0.3.0",
@@ -20,7 +20,8 @@
       "buttons": [],
       "bar": false,
       "chrome": true,
-      "fill": true
+      "fill": true,
+      "immersiveId7": true
     }
   ],
   "settings": [],
