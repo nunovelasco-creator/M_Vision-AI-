@@ -20,7 +20,7 @@ function create(o){
  function dispose(r){for(const sub of r.subs){try{if(sub&&sub.shutdown)Promise.resolve(sub.shutdown()).catch(()=>{});}catch(e){}}r.subs=[];}
  function end(reason,save){
   const r=run;if(!r)return;run=null;epoch++;dispose(r);
-  report={schema:1,version:'0.3.0',started:r.started,ended:now(),reason,validatedObjectCoordinates:false,videoDecoded:false,uds:'not executed: unverified object DIDs',interfaces:r.entries,localStart:r.localStart,localEnd:o.local(),limits:{durationMs:limit,maxSamplesPerField:3,stringsOmitted:true}};
+  report={schema:1,version:'0.3.1',started:r.started,ended:now(),reason,validatedObjectCoordinates:false,videoDecoded:false,uds:'not executed: unverified object DIDs',interfaces:r.entries,localStart:r.localStart,localEnd:o.local(),limits:{durationMs:limit,maxSamplesPerField:3,stringsOmitted:true}};
   status=reason==='complete'?'Recolha concluída':'Recolha interrompida';
   if(save&&o.allowed()){try{saved=o.save(report);status=saved.usb?'Exportado para USB':saved.local?'Guardado localmente; USB indisponível':'Falha ao guardar';}catch(e){status='Falha ao guardar';}}
  }

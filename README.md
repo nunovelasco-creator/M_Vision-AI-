@@ -1,4 +1,4 @@
-# M_Vision AI — Startup V0.3.0
+# M_Vision AI — Startup V0.3.1
 
 Independent BMW G31 / MGU ID7 research project. Central display first; DKOMBI and HUD deferred.
 
@@ -22,9 +22,13 @@ The visualization panel now spans 1,390 of 1,600 logical pixels (86.9% of displa
 ## Test without SSH
 Node 18+: `npm test` then `npm run preview`. Open `dist/M_Vision_Startup.html` in a browser. No network dependency. Import the normalized synthetic sample `fixtures/offline-demo.json` or compatible recordings. A local video player decodes a selected video using the browser; it is not connected to the scene or inference. GitHub Actions also generates the HTML artifact. Keyboard arrows/Enter supported in the browser.
 
-## V0.3.0 — Car Radar research probe
+## V0.3.1 — Car Radar research probe
 
 On a stationary vehicle, open Diagnostics and select **Recolher e exportar**. A bounded 30-second collection tests optional SOME/IP object, blind-spot and chassis interfaces, records up to three redacted samples per field, catalogs candidate environmental services and snapshots video process names/network counters. It automatically saves M_Vision_AI_Report.json to app storage and a verified writable USB mass-storage mount when accessible. No VIN, credentials, GPS, or arbitrary string payloads are exported. No UDS guessing, packet capture, camera activation or invented object coordinates. A provider response is not proof of an object list. This is an independent implementation informed by [Car Radar](https://github.com/sergshamiryan/mgu-car-radar); no app source copied. The MGU SDK is not included.
+
+## V0.3.1 — G31 installation compatibility hotfix
+
+The on-car Store preflight for 0.3.0 rejected five fields: LaneSlope, MassVehicle, StabilizationManagement, ActualSteeringAngleDriver and ActualValueRPMWheel. Removed the four affected interfaces from the install manifest and active probe list. Other previously unflagged optional research candidates (16 interfaces) remain unverified; stationary gate, installer validation and local diagnostics are unchanged. See [compatibility record](docs/G31-COMPATIBILITY.md). No claim of successful installation until retested on-car.
 
 ## MGU
 The MIT App Kit runtime and builder are included (English/Latin build subset, pinned upstream revision). BMW oap-sdk must be supplied by the compatible Store environment on the car; it is not redistributed. Optional app-private recording.json is imported at startup; catalog inventory reads only the known local JSON if permitted. No ECU write, no diagnostic UDS traffic, no camera takeover. Only optional read/subscribe SOME/IP interfaces on explicit request. Native rendering requires current zero speed and positive foreground focus; stock display priority and physical runtime compatibility remain untested. No automatic start. Experimental Store source: add this repository on the main branch. Internal app ID is m_vision (matches source directory). Requires idrive7-renderd 2.1.19 or compatible Store-managed runtime. On-car build and installation have not been verified.

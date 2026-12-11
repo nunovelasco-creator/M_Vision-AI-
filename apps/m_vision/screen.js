@@ -31,7 +31,7 @@ function draw(cv,d){
  const targets=[];const tx=(s,x,y,n,c)=>T.text(cv,s,x,y,n,c);
  const button=(id,title,x,y,w,h,active)=>{T.card(cv,x,y,w,h,active);tx(title,x+10,y+h-14,17);targets.push({id,x,y,w,h});};
  const iconButton=(id,key,x,y,w,h,active)=>{T.card(cv,x,y,w,h,active);if(active)T.stripes(cv,x+9,y+7,5,3);glyph(cv,key,x+w/2,y+h/2-1,active?C.blue:C.ink);targets.push({id,x,y,w,h});};
- T.carbon(cv,d.theme);cv.fillRect(0,38,1600,41,'#0c1015');T.stripes(cv,18,50,12,16);tx('M_VISION AI',68,67,24);tx(pages[d.page]||'',260,67,22,C.muted);tx('STARTUP V0.3.0',1390,66,17,C.muted);
+ T.carbon(cv,d.theme);cv.fillRect(0,38,1600,41,'#0c1015');T.stripes(cv,18,50,12,16);tx('M_VISION AI',68,67,24);tx(pages[d.page]||'',260,67,22,C.muted);tx('STARTUP V0.3.1',1390,66,17,C.muted);
  if(d.blocked){tx('Pré-visualização bloqueada',400,240,34,C.amber);tx('Sinal de veículo parado obrigatório.',400,280,24,C.muted);return targets;}
  if(d.closed){tx('Aplicação encerrada',400,240,32);return targets;}
  ['bird','radar','chip','diag','settings','info'].forEach((k,i)=>iconButton('page-'+i,k,12,85+i*50,88,46,d.page===i));
@@ -70,7 +70,7 @@ function draw(cv,d){
   }
  }else if(d.page===4){
   tx('Personalização',132,170,28);button('theme',d.theme==='carbon'?'Carbono: ON':'Grafite: ON',132,195,280,55,true);tx('Zoom: '+d.zoom.toFixed(1)+'x',132,295,22);button('zoom-','Zoom -',132,320,140,52,false);button('zoom+','Zoom +',285,320,140,52,false);
- }else{tx('M_Vision AI Startup V0.3.0',132,175,31);tx('BMW ID7 / G31 LCI',132,225,22,C.muted);tx('Aplicação independente da M_Tube',132,260,22);tx('DKOMBI e HUD: fases posteriores',132,300,20,C.muted);tx('Sem controlo do veículo. Sem assistência à condução.',132,350,21,C.amber);}
+ }else{tx('M_Vision AI Startup V0.3.1',132,175,31);tx('BMW ID7 / G31 LCI',132,225,22,C.muted);tx('Aplicação independente da M_Tube',132,260,22);tx('DKOMBI e HUD: fases posteriores',132,300,20,C.muted);tx('Sem controlo do veículo. Sem assistência à condução.',132,350,21,C.amber);}
  return targets;
 }
 module.exports={draw,VIEW,modules};

@@ -1,5 +1,5 @@
 'use strict';
-// Interface names are research leads, not confirmed wire definitions.
+// Research candidates, not confirmed wire definitions. Rejected fields excluded from active probe.
 module.exports=[
   {
     "group": "ADAS",
@@ -117,35 +117,6 @@ module.exports=[
     "fields": [
       "statusLeft",
       "statusRight"
-    ]
-  },
-  {
-    "group": "CHASSIS",
-    "iface": "de.bmw.chassis.VehicleModel",
-    "fields": [
-      "LaneSlope",
-      "MassVehicle"
-    ]
-  },
-  {
-    "group": "CHASSIS",
-    "iface": "de.bmw.chassis.VehicleStabilizationManagement",
-    "fields": [
-      "StabilizationManagement"
-    ]
-  },
-  {
-    "group": "CHASSIS",
-    "iface": "de.bmw.chassis.SteeringAngle",
-    "fields": [
-      "ActualSteeringAngleDriver"
-    ]
-  },
-  {
-    "group": "CHASSIS",
-    "iface": "de.bmw.powertrain.Powertrain",
-    "fields": [
-      "ActualValueRPMWheel"
     ]
   },
   {

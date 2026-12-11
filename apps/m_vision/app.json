@@ -1,8 +1,8 @@
 {
   "id": "m_vision",
   "title": "M_Vision AI",
-  "description": "Startup 0.3.0 — local research preview, parked only",
-  "version": "0.3.0",
+  "description": "Startup 0.3.1 — local research preview, parked only",
+  "version": "0.3.1",
   "vendor": "custom",
   "loggingId": "MVAI",
   "iconGlyph": "MV",
@@ -118,27 +118,6 @@
       "_optional": "experimental read-only interface; not confirmed",
       "statusLeft": "rs",
       "statusRight": "rs"
-    },
-    "de.bmw.chassis.VehicleModel": {
-      "_instances": "1",
-      "_optional": "experimental read-only interface; not confirmed",
-      "LaneSlope": "rs",
-      "MassVehicle": "rs"
-    },
-    "de.bmw.chassis.VehicleStabilizationManagement": {
-      "_instances": "1",
-      "_optional": "experimental read-only interface; not confirmed",
-      "StabilizationManagement": "rs"
-    },
-    "de.bmw.chassis.SteeringAngle": {
-      "_instances": "1",
-      "_optional": "experimental read-only interface; not confirmed",
-      "ActualSteeringAngleDriver": "rs"
-    },
-    "de.bmw.powertrain.Powertrain": {
-      "_instances": "1",
-      "_optional": "experimental read-only interface; not confirmed",
-      "ActualValueRPMWheel": "rs"
     },
     "de.bmw.infotainment.vehicle.CDS2": {
       "_instances": "1",
