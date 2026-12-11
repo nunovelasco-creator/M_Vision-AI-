@@ -1,9 +1,9 @@
 {
   "name": "m-vision-ai-startup",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "private": true,
   "scripts": {
-    "test": "node tests/startup.js && node tests/v02.js",
+    "test": "node tests/startup.js && node tests/v02.js && node tests/probe.js",
     "catalog": "node tools/catalog.js",
     "preview": "node tools/build-preview.js"
   }

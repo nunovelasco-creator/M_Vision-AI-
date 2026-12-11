@@ -1,8 +1,8 @@
 {
   "id": "m_vision_ai",
   "title": "M_Vision AI",
-  "description": "Startup 0.2.1 — local research preview, parked only",
-  "version": "0.2.1",
+  "description": "Startup 0.3.0 — local research preview, parked only",
+  "version": "0.3.0",
   "vendor": "custom",
   "loggingId": "MVAI",
   "iconGlyph": "MV",
@@ -29,6 +29,120 @@
       "_instances": "1",
       "statusCarSpeed2": "rs",
       "_optional": "stationary gate; no valid signal means blocked"
+    },
+    "de.bmw.driverassistance.ObjectModel": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "objectList": "rs",
+      "objects": "rs"
+    },
+    "de.bmw.driverassistance.Surroundings": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "objects": "rs",
+      "objectList": "rs"
+    },
+    "de.bmw.drivingassistance.ObjectData": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "objects": "rs",
+      "objectList": "rs"
+    },
+    "de.bmw.adas.ObjectList": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "objects": "rs",
+      "objectList": "rs"
+    },
+    "de.bmw.fas.ObjectData": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "objects": "rs",
+      "objectList": "rs"
+    },
+    "de.bmw.sensorfusion.ObjectList": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "objects": "rs",
+      "objectList": "rs"
+    },
+    "de.bmw.perception.Objects": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "objects": "rs"
+    },
+    "de.bmw.chassis.ObjectModel": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "objectList": "rs",
+      "objects": "rs"
+    },
+    "de.bmw.chassis.Surroundings": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "objects": "rs"
+    },
+    "de.bmw.infrastructure.SituationAnalysis": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "situation": "rs",
+      "objects": "rs"
+    },
+    "de.bmw.infrastructure.EnvironmentModel": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "objects": "rs",
+      "objectList": "rs"
+    },
+    "de.bmw.infotainment.driverassistance.ObjectData": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "objects": "rs"
+    },
+    "de.bmw.driverassistance.BlindSpot": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "statusLeft": "rs",
+      "statusRight": "rs",
+      "warning": "rs"
+    },
+    "de.bmw.driverassistance.LaneChange": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "warning": "rs",
+      "status": "rs"
+    },
+    "de.bmw.driverassistance.SideCollision": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "statusLeft": "rs",
+      "statusRight": "rs"
+    },
+    "de.bmw.chassis.VehicleModel": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "LaneSlope": "rs",
+      "MassVehicle": "rs"
+    },
+    "de.bmw.chassis.VehicleStabilizationManagement": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "StabilizationManagement": "rs"
+    },
+    "de.bmw.chassis.SteeringAngle": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "ActualSteeringAngleDriver": "rs"
+    },
+    "de.bmw.powertrain.Powertrain": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "ActualValueRPMWheel": "rs"
+    },
+    "de.bmw.infotainment.vehicle.CDS2": {
+      "_instances": "1",
+      "_optional": "experimental read-only interface; not confirmed",
+      "statusYawVelocityVehicle": "rs"
     }
   }
 }

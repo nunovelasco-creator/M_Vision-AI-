@@ -15,5 +15,5 @@ jobs:
       - run: npm run preview
       - uses: actions/upload-artifact@v4
         with:
-          name: m-vision-startup-v02-pc
+          name: m-vision-startup-v03-pc
           path: dist/M_Vision_Startup.html

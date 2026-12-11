@@ -31,7 +31,7 @@ function draw(cv,d){
  const targets=[];const tx=(s,x,y,n,c)=>T.text(cv,s,x,y,n,c);
  const button=(id,title,x,y,w,h,active)=>{T.card(cv,x,y,w,h,active);tx(title,x+10,y+h-14,17);targets.push({id,x,y,w,h});};
  const iconButton=(id,key,x,y,w,h,active)=>{T.card(cv,x,y,w,h,active);if(active)T.stripes(cv,x+9,y+7,5,3);glyph(cv,key,x+w/2,y+h/2-1,active?C.blue:C.ink);targets.push({id,x,y,w,h});};
- T.carbon(cv,d.theme);cv.fillRect(0,38,1600,41,'#0c1015');T.stripes(cv,18,50,12,16);tx('M_VISION AI',68,67,24);tx(pages[d.page]||'',260,67,22,C.muted);tx('STARTUP V0.2.1',1390,66,17,C.muted);
+ T.carbon(cv,d.theme);cv.fillRect(0,38,1600,41,'#0c1015');T.stripes(cv,18,50,12,16);tx('M_VISION AI',68,67,24);tx(pages[d.page]||'',260,67,22,C.muted);tx('STARTUP V0.3.0',1390,66,17,C.muted);
  if(d.blocked){tx('Pré-visualização bloqueada',400,240,34,C.amber);tx('Sinal de veículo parado obrigatório.',400,280,24,C.muted);return targets;}
  if(d.closed){tx('Aplicação encerrada',400,240,32);return targets;}
  ['bird','radar','chip','diag','settings','info'].forEach((k,i)=>iconButton('page-'+i,k,12,85+i*50,88,46,d.page===i));
@@ -58,13 +58,19 @@ function draw(cv,d){
   button('zoom-','−',1090,448,65,45,false);button('zoom+','+',1162,448,65,45,false);
   button('demo','Demo',1234,448,110,45,!d.rec);if(d.rec)button('play',d.playing?'Pausa':'Play',1351,448,130,45,d.playing);
  }else if(d.page===3){
-  tx('Diagnóstico dos módulos — sem subscrição ADAS',132,155,25);
+  tx('Diagnóstico dos módulos — receção experimental',132,155,25);
   modules.forEach((m,i)=>{const y=188+i*40;T.rect(cv,135,y-12,10,10,5,m.led);glyph(cv,m.icon,169,y-5,C.ink);tx(m.name,195,y,19);tx(m.state,465,y,19,C.muted);});
   tx('LED âmbar: catalogado / cinzento: inativo ou não validado',132,410,17,C.muted);tx(d.diag,132,440,18,C.muted);
-  if(d.logs.length)tx(d.logs[d.logs.length-1],132,470,16,C.muted);if(d.err)tx(d.err,900,470,18,C.amber);
+  if(d.logs.length)tx(d.logs[d.logs.length-1],132,470,16,C.muted);
+  if(d.probe){const p=d.probe;tx('Car Radar / recolha de dados',815,185,24,C.blue);tx(p.status+(p.active?' · '+p.seconds+' s':''),815,220,19,C.amber);
+   p.groups.forEach((g,i)=>tx(g.group+': '+g.receiving+' com dados / '+g.available+' disponíveis / '+g.tried+' testadas',815,250+i*31,17,C.muted));
+   if(!p.active)button('probe-start','Recolher e exportar',815,350,310,48,false);
+   if(!p.active&&p.saved)button('probe-export','Exportar novamente',1135,350,340,48,false);
+   if(p.saved)tx(p.saved.file,815,425,16,C.muted);
+  }
  }else if(d.page===4){
   tx('Personalização',132,170,28);button('theme',d.theme==='carbon'?'Carbono: ON':'Grafite: ON',132,195,280,55,true);tx('Zoom: '+d.zoom.toFixed(1)+'x',132,295,22);button('zoom-','Zoom -',132,320,140,52,false);button('zoom+','Zoom +',285,320,140,52,false);
- }else{tx('M_Vision AI Startup V0.2.1',132,175,31);tx('BMW ID7 / G31 LCI',132,225,22,C.muted);tx('Aplicação independente da M_Tube',132,260,22);tx('DKOMBI e HUD: fases posteriores',132,300,20,C.muted);tx('Sem controlo do veículo. Sem assistência à condução.',132,350,21,C.amber);}
+ }else{tx('M_Vision AI Startup V0.3.0',132,175,31);tx('BMW ID7 / G31 LCI',132,225,22,C.muted);tx('Aplicação independente da M_Tube',132,260,22);tx('DKOMBI e HUD: fases posteriores',132,300,20,C.muted);tx('Sem controlo do veículo. Sem assistência à condução.',132,350,21,C.amber);}
  return targets;
 }
 module.exports={draw,VIEW,modules};

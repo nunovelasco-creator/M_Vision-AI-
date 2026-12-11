@@ -1,4 +1,4 @@
-# M_Vision AI — Startup V0.2.1
+# M_Vision AI — Startup V0.3.0
 
 Independent BMW G31 / MGU ID7 research project. Central display first; DKOMBI and HUD deferred.
 
@@ -22,8 +22,12 @@ The visualization panel now spans 1,390 of 1,600 logical pixels (86.9% of displa
 ## Test without SSH
 Node 18+: `npm test` then `npm run preview`. Open `dist/M_Vision_Startup.html` in a browser. No network dependency. Import the normalized synthetic sample `fixtures/offline-demo.json` or compatible recordings. A local video player decodes a selected video using the browser; it is not connected to the scene or inference. GitHub Actions also generates the HTML artifact. Keyboard arrows/Enter supported in the browser.
 
+## V0.3.0 — Car Radar research probe
+
+On a stationary vehicle, open Diagnostics and select **Recolher e exportar**. A bounded 30-second collection tests optional SOME/IP object, blind-spot and chassis interfaces, records up to three redacted samples per field, catalogs candidate environmental services and snapshots video process names/network counters. It automatically saves M_Vision_AI_Report.json to app storage and a verified writable USB mass-storage mount when accessible. No VIN, credentials, GPS, or arbitrary string payloads are exported. No UDS guessing, packet capture, camera activation or invented object coordinates. A provider response is not proof of an object list. This is an independent implementation informed by [Car Radar](https://github.com/sergshamiryan/mgu-car-radar); no app source copied. The MGU SDK is not included.
+
 ## MGU
-Native entry and manifest require a compatible App Kit, not bundled. Optional app-private recording.json is imported at startup; catalog inventory reads only the known local JSON if permitted. No ECU write, no ADAS requests, no camera takeover. Native rendering requires current zero speed and positive foreground focus; stock display priority and physical runtime compatibility remain untested. No automatic start. No Store package/release yet.
+Native entry and manifest require a compatible App Kit, not bundled. Optional app-private recording.json is imported at startup; catalog inventory reads only the known local JSON if permitted. No ECU write, no diagnostic UDS traffic, no camera takeover. Only optional read/subscribe SOME/IP interfaces on explicit request. Native rendering requires current zero speed and positive foreground focus; stock display priority and physical runtime compatibility remain untested. No automatic start. Store-source packaging is experimental; on-car build and installation are unverified.
 
 ## Evidence and scope
 [Research](docs/RESEARCH.md) · [Roadmap](docs/ROADMAP.md) · [Scene contract](docs/SCENE.md) · [Offline format](docs/OFFLINE.md).
